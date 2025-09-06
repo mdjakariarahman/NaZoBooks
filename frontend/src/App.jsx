@@ -10,6 +10,7 @@ import Login from './pages/Login.jsx'
 import PlaceOrder from './pages/PlaceOrder.jsx'
 import Navbar from './components/Navbar.jsx'
 import Orders from './pages/Orders.jsx'
+import Profile from './pages/Profile.jsx'
 import Footer from './components/Footer.jsx'
 import SearchBar from './components/SearchBar.jsx'
 import { ToastContainer, toast } from 'react-toastify';
@@ -31,6 +32,7 @@ const App = () => {
         <Route path='/login' element={<Login />} />
         <Route path='/place-order' element={<PlaceOrder />} />
         <Route path='/orders' element={<Orders />} />
+        <Route path='/profile' element={<Profile />} />
       </Routes>
       <Footer />
       
