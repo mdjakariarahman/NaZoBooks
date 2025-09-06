@@ -18,8 +18,19 @@ connectDB();
 
 const app = express();
 
-// Middleware
-app.use(cors());
+// CORS Middleware - allow multiple frontends
+const allowedOrigins = [
+  'http://localhost:3000', // main frontend
+  'http://localhost:3001', // admin frontend
+  'http://localhost:5173'  // new React frontend
+];
+
+app.use(cors({
+  origin: allowedOrigins,
+  credentials: true
+}));
+
+// Other Middleware
 app.use(express.json());
 
 // Routes

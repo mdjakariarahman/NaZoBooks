@@ -1,0 +1,74 @@
+.dashboard h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.stat-icon.books {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.stat-icon.users {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.stat-icon.orders {
+  background-color: #fff3e0;
+  color: #f57c00;
+}
+
+.stat-icon.revenue {
+  background-color: #f1f8e9;
+  color: #689f38;
+}
+
+.stat-info h3 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.stat-info p {
+  margin: 0;
+  color: #666;
+}
+
+.recent-orders {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.recent-orders h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
